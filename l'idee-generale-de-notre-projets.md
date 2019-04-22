@@ -3,3 +3,9 @@ En tant que un joueur si je donne un nombre et que le nombre correspond au nombr
 Le niveau de difficulté correspond à la taille de l'intervalle et le nombre d'essais possibles
 
 Plus que la taille est grande, plus est difficile de trouver
+
+[[images/design1.jpg]]
+
+[[images/design2.jpg]]
+
+[[images/Screenshot1.jpeg]]
