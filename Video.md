@@ -1,3 +1,3 @@
 video
 
-[[video.mp4]]
+[[images/video.mp4]]
