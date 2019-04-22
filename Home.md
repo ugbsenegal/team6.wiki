@@ -6,4 +6,3 @@ here is the team members
 
 [[images/teamMemers.jpg]]
 
-https://github.com/ugbsenegal/team6/raw/master/videoandroid.mp4
