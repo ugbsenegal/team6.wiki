@@ -4,5 +4,5 @@ here is the team members
 2. Aissatou Laye Mbengue
 3. Mouhamed Khoutbou Thiam
 
-[[images/teamMemers.jpg]]
+[[images/teamMember.jpg]]
 
